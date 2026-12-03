@@ -1,3 +1,9 @@
+---
+paths:
+  - "index.html"
+  - "_layouts/*.html"
+---
+
 # Rules to Tame iOS Safari Layout Weirdness (Tailwind-ready)
 
 1. **Stop using `h-screen` for full-height UI; switch to the new viewport units**

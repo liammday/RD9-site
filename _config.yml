@@ -14,6 +14,8 @@ plugins: []
 exclude:
   - "scripts/*.pyc"
   - "README.md"
+  - "CLAUDE.md"
+  - "docs"
   - "node_modules"
   - "Gemfile.lock" # will still be committed, but avoids duplication in site output
   - "vendor"
