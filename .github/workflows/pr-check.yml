@@ -1,0 +1,20 @@
+# Always-run check, required on main by branch protection.
+# It runs on every pull request (no path filters) so GitHub's auto-merge
+# always has a required check to wait on. Keep it fast and dependency-free.
+name: PR check
+
+on:
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: pr-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  pr-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "PR check passed (always-run gate for auto-merge, process standard 2026-12)."
